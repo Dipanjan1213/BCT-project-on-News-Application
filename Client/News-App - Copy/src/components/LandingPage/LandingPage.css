@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    /* background-image: url("https://yi-files.yellowimages.com/products/1807000/1807857/2907653-cover.jpg"); */
+}
+
+.landing-container {
+    text-align: center;
+    /* background: lightskyblue; */
+    background-image: url("https://cdn.pixabay.com/photo/2021/09/12/07/58/banner-6617553_1280.jpg");
+    background-size:cover;
+    background-position-x: center;
+    background-position-y: top;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    backface-visibility: hidden;
+    box-sizing:initial;
+    
+}
+
+.style{
+    display: flex;
+    gap: 10px;
+}
+
+.lh1 {
+    color: darkseagreen;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.lbtn button {
+    background-color: #007bff;
+    color: grey;
+    border: none;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s ease;
+}
+
+.lbtn button:hover {
+    background-color: #0056b3;
+}
